@@ -2,7 +2,7 @@
 
 **AgroPredict** adalah aplikasi web *Machine Learning* dan *Deep Learning* berbasis **Streamlit** untuk merekomendasikan komoditas tanaman paling optimal berdasarkan kandungan unsur hara tanah (**Nitrogen, Fosfor, Kalium, pH**) dan kondisi iklim mikro (**suhu, kelembapan, curah hujan, kelembapan tanah, penyinaran matahari, dan kecepatan angin**).
 
-🔗 **Live Demo:** `[Tempel link Streamlit Community Cloud setelah deploy]`
+🔗 **Live Demo:** [https://agropredict-app.streamlit.app](https://agropredict-app.streamlit.app)
 
 ---
 
@@ -62,9 +62,17 @@ Evaluasi pada **4.400 data uji** (200 sampel per tanaman):
 ## 🚀 Instalasi & Menjalankan Lokal
 
 ```bash
-git clone [https://github.com/](https://github.com/)<username-github>/agropredict.git
+git clone [https://github.com/irfan5777/agropredict.git](https://github.com/irfan5777/agropredict.git)
 cd agropredict
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 streamlit run app.py
+```
+
+---
+
+## 👤 Pengembang
+
+**Muhammad Shohibul Irfan** (NIM: `202510370110256`)  
+Program Studi Informatika — Universitas Muhammadiyah Malang
